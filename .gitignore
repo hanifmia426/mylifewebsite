@@ -1,1 +1,2 @@
 node_modules\ndist\n.env\n.env.local\n.env.*.local\n.convex\n
+.env.local
